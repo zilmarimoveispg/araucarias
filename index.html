@@ -28,7 +28,7 @@
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 6 8 26v4h6v-6l18-14 18 14v6h6v-4L32 6z' fill='%23c9a227'/%3E%3Cpath d='M14 30v26h12V40h12v16h12V30L32 14 14 30z' fill='%230d2137'/%3E%3Crect x='27' y='44' width='10' height='12' fill='%23c9a227'/%3E%3C/svg%3E">
 
-<!-- Google Tag Manager (carregamento diferido: 1ª interação ou logo após o load) -->
+<!-- Google Tag Manager (carregamento diferido: 1ª interação do visitante ou 6s após o load) -->
 <script>
 window.dataLayer=window.dataLayer||[];
 (function(w,d,s,l,i){
@@ -43,7 +43,7 @@ window.dataLayer=window.dataLayer||[];
   ['pointerdown','touchstart','keydown','scroll','mousemove'].forEach(function(ev){
     w.addEventListener(ev,boot,{once:true,passive:true});
   });
-  w.addEventListener('load',function(){setTimeout(boot,3000);},{once:true});
+  w.addEventListener('load',function(){setTimeout(boot,6000);},{once:true});
 })(window,document,'script','dataLayer','GTM-N6DNL7LD');
 </script>
 <!-- End Google Tag Manager -->

@@ -180,7 +180,7 @@ window.dataLayer=window.dataLayer||[];
   .type-card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px}
   .type-card h3{color:#fff;font-size:21px}
   .type-card .from{font-size:12px;color:#c3d0de}
-  .type-card .from b{display:block;font-size:26px;color:var(--gold-2)}
+  .type-card .from b{display:block;font-size:26px;color:var(--gold-2);white-space:nowrap}
   .type-card ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
   .type-card li{font-size:12.5px;background:rgba(255,255,255,.09);padding:6px 12px;border-radius:50px;color:#dde6ef}
   .table-scroll{overflow-x:auto;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03)}
@@ -191,6 +191,7 @@ window.dataLayer=window.dataLayer||[];
   tbody tr:hover{background:rgba(255,255,255,.05)}
   tbody th.apto{font-weight:800;color:#fff}
   tbody td.price{font-weight:800;color:var(--gold-2)}
+  .res{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#dbe4ee;font-size:11.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:5px 12px;border-radius:50px}
   .cond{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
   .cond .c{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:20px 22px}
   .cond .c b{color:var(--gold-2);font-size:14px;display:block;margin-bottom:6px}
@@ -260,6 +261,7 @@ window.dataLayer=window.dataLayer||[];
     .trust .wrap{grid-template-columns:1fr 1fr}
     .amen-grid{grid-template-columns:1fr 1fr}
     .type-cards,.cond{grid-template-columns:1fr}
+    .type-card .top{flex-direction:column;gap:6px}
     .foot-grid{grid-template-columns:1fr}
     .gal .wide{grid-column:span 2}
   }
@@ -507,23 +509,23 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
     <div class="type-cards">
       <div class="type-card">
         <div class="top">
-          <div><h3>2 Dormitórios · 2 Suítes</h3><span class="from">Finais 01 — 79,51 m² privativos</span></div>
-          <div class="from">a partir de<b>R$ 745.008</b></div>
+          <div><h3>2 Dormitórios · 2 Suítes</h3><span class="from">Finais 01 — 79,510 m² privativos</span></div>
+          <div class="from">a partir de<b>R$ 795.100</b></div>
         </div>
-        <ul><li>🌊 Vista para o mar</li><li>79,51 m² privativos</li><li>160,03 m² totais</li><li>2 vagas (20,70 m²)</li></ul>
+        <ul><li>🌊 Vista para o mar</li><li>79,510 m² privativos</li><li>160,033 m² totais</li><li>2 vagas (20,70 m²)</li></ul>
       </div>
       <div class="type-card">
         <div class="top">
           <div><h3>2 Dormitórios · 1 Suíte</h3><span class="from">Finais 02 e 06 — 71 a 77 m² privativos</span></div>
-          <div class="from">a partir de<b>R$ 677.540</b></div>
+          <div class="from">a partir de<b>R$ 727.464</b></div>
         </div>
-        <ul><li>🌊 Vista para o mar</li><li>71,32 a 77,01 m² privativos</li><li>146 a 156 m² totais</li><li>2 vagas (20,70 m²)</li></ul>
+        <ul><li>🌊 Vista para o mar</li><li>71,320 a 77,010 m² privativos</li><li>146,585 a 155,836 m² totais</li><li>2 vagas (20,70 m²)</li></ul>
       </div>
     </div>
 
     <div class="table-scroll">
       <table>
-        <caption>Unidades disponíveis, valores e condições de pagamento — tabela atualizada em 06/07/2026.</caption>
+        <caption>Unidades, valores e condições de pagamento — tabela atualizada em 05/08/2026.</caption>
         <thead>
           <tr>
             <th scope="col">Apto</th><th scope="col">Tipologia</th><th scope="col">Área priv.</th><th scope="col">Área total</th><th scope="col">Vagas</th>
@@ -531,21 +533,20 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
           </tr>
         </thead>
         <tbody>
-          <tr><th scope="row" class="apto">101</th><td>2 dorm · 2 suítes</td><td>79,51 m²</td><td>160,03 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 745.008,70</td><td>R$ 111.751,31</td><td>R$ 111.751,31</td><td>R$ 4.345,88</td></tr>
-          <tr><th scope="row" class="apto">201</th><td>2 dorm · 2 suítes</td><td>79,51 m²</td><td>160,03 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 745.008,70</td><td>R$ 111.751,31</td><td>R$ 111.751,31</td><td>R$ 4.345,88</td></tr>
-          <tr><th scope="row" class="apto">301</th><td>2 dorm · 2 suítes</td><td>79,51 m²</td><td>160,03 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 754.947,45</td><td>R$ 113.242,12</td><td>R$ 113.242,12</td><td>R$ 4.403,86</td></tr>
-          <tr><th scope="row" class="apto">401</th><td>2 dorm · 2 suítes</td><td>79,51 m²</td><td>160,03 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 754.947,45</td><td>R$ 113.242,12</td><td>R$ 113.242,12</td><td>R$ 4.403,86</td></tr>
-          <tr><th scope="row" class="apto">501</th><td>2 dorm · 2 suítes</td><td>79,51 m²</td><td>160,03 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 764.886,20</td><td>R$ 114.732,93</td><td>R$ 114.732,93</td><td>R$ 4.461,84</td></tr>
-          <tr><th scope="row" class="apto">601</th><td>2 dorm · 2 suítes</td><td>79,51 m²</td><td>160,03 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 764.886,20</td><td>R$ 114.732,93</td><td>R$ 114.732,93</td><td>R$ 4.461,84</td></tr>
-          <tr><th scope="row" class="apto">302</th><td>2 dorm · 1 suíte</td><td>71,32 m²</td><td>146,59 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 677.540,00</td><td>R$ 101.631,00</td><td>R$ 101.631,00</td><td>R$ 3.952,32</td></tr>
-          <tr><th scope="row" class="apto">502</th><td>2 dorm · 1 suíte</td><td>71,32 m²</td><td>146,59 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 686.455,00</td><td>R$ 102.968,25</td><td>R$ 102.968,25</td><td>R$ 4.004,32</td></tr>
-          <tr><th scope="row" class="apto">106</th><td>2 dorm · 1 suíte</td><td>77,01 m²</td><td>155,84 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 721.583,70</td><td>R$ 108.237,56</td><td>R$ 108.237,56</td><td>R$ 4.209,24</td></tr>
-          <tr><th scope="row" class="apto">206</th><td>2 dorm · 1 suíte</td><td>77,01 m²</td><td>155,84 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 721.583,70</td><td>R$ 108.237,56</td><td>R$ 108.237,56</td><td>R$ 4.209,24</td></tr>
-          <tr><th scope="row" class="apto">406</th><td>2 dorm · 1 suíte</td><td>77,01 m²</td><td>155,84 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 731.209,95</td><td>R$ 109.681,49</td><td>R$ 109.681,49</td><td>R$ 4.265,39</td></tr>
+          <tr><th scope="row" class="apto">101</th><td>2 dorm · 2 suítes</td><td>79,510 m²</td><td>160,033 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 795.100,00</td><td>R$ 119.265,00</td><td>R$ 119.265,00</td><td>R$ 4.638,08</td></tr>
+          <tr><th scope="row" class="apto">201</th><td>2 dorm · 2 suítes</td><td>79,510 m²</td><td>160,033 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 803.051,00</td><td>R$ 120.457,65</td><td>R$ 120.457,65</td><td>R$ 4.684,46</td></tr>
+          <tr><th scope="row" class="apto">301</th><td>2 dorm · 2 suítes</td><td>79,510 m²</td><td>160,033 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 811.002,00</td><td>R$ 121.650,30</td><td>R$ 121.650,30</td><td>R$ 4.730,85</td></tr>
+          <tr><th scope="row" class="apto">401</th><td>2 dorm · 2 suítes</td><td>79,510 m²</td><td>160,033 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 818.953,00</td><td>R$ 122.842,95</td><td>R$ 122.842,95</td><td>R$ 4.777,23</td></tr>
+          <tr><th scope="row" class="apto">501</th><td>2 dorm · 2 suítes</td><td>79,510 m²</td><td>160,033 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 826.904,00</td><td>R$ 124.035,60</td><td>R$ 124.035,60</td><td>R$ 4.823,61</td></tr>
+          <tr><th scope="row" class="apto">601</th><td>2 dorm · 2 suítes</td><td>79,510 m²</td><td>160,033 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 834.855,00</td><td colspan="3"><span class="res">Reservado</span></td></tr>
+          <tr><th scope="row" class="apto">302</th><td>2 dorm · 1 suíte</td><td>71,320 m²</td><td>146,585 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 727.464,00</td><td>R$ 109.119,60</td><td>R$ 109.119,60</td><td>R$ 4.243,54</td></tr>
+          <tr><th scope="row" class="apto">106</th><td>2 dorm · 1 suíte</td><td>77,010 m²</td><td>155,836 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 777.801,00</td><td>R$ 116.670,15</td><td>R$ 116.670,15</td><td>R$ 4.537,17</td></tr>
+          <tr><th scope="row" class="apto">206</th><td>2 dorm · 1 suíte</td><td>77,010 m²</td><td>155,836 m²</td><td>2 (20,70 m²)</td><td class="price">R$ 777.801,00</td><td colspan="3"><span class="res">Reservado</span></td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">🔥 Últimas unidades disponíveis. Todas as unidades com 2 dormitórios e vista para o mar (finais 01 com 2 suítes; demais com 1 suíte). Tabela atualizada em 06/07/2026 — valores e disponibilidade sujeitos a alteração sem aviso prévio.</p>
+    <p class="note">🔥 Restam 7 unidades disponíveis. Todas com 2 dormitórios e vista para o mar (finais 01 com 2 suítes; demais com 1 suíte). Tabela atualizada em 05/08/2026 — valores e disponibilidade sujeitos a alteração sem aviso prévio.<br>
+    Em propostas com imóvel e/ou veículo como parte do pagamento, os custos de transferência para a vendedora correm por conta do comprador. A construtora poderá adquirir mobiliário para as áreas comuns do prédio e, nesse caso, cobrará de cada comprador a quota referente à sua unidade.</p>
 
     <div class="cond">
       <div class="c">
@@ -684,7 +685,7 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
 {"@context":"https://schema.org","@graph":[
 {"@type":"RealEstateAgent","@id":"https://www.frentemarpg.com.br/#agente","name":"Zilmar Fonseca — Corretor de Imóveis","alternateName":"Zilmar Imóveis","url":"https://www.zilmarimoveis.com.br","telephone":"+55-13-99752-5001","areaServed":"Praia Grande, SP","address":{"@type":"PostalAddress","streetAddress":"Av. Pres. Castelo Branco, 12998","addressLocality":"Praia Grande","addressRegion":"SP","addressCountry":"BR"}},
 {"@type":"ApartmentComplex","name":"Residencial Parque das Araucárias","url":"https://www.frentemarpg.com.br/","image":"https://www.frentemarpg.com.br/img/hero-908.webp?v=3","description":"Apartamentos de 2 dormitórios em Praia Grande/SP, todos de frente para o mar, com lazer completo no mezanino e na cobertura. Entrega prevista para fevereiro de 2027.","numberOfAccommodationUnits":72,"petsAllowed":true,"address":{"@type":"PostalAddress","streetAddress":"Av. Presidente Castelo Branco, 16040 — Vila Balneária","addressLocality":"Praia Grande","addressRegion":"SP","addressCountry":"BR"},"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Piscina adulto e infantil","value":true},{"@type":"LocationFeatureSpecification","name":"Salão de festas","value":true},{"@type":"LocationFeatureSpecification","name":"Espaço fitness","value":true},{"@type":"LocationFeatureSpecification","name":"Sauna","value":true},{"@type":"LocationFeatureSpecification","name":"Brinquedoteca","value":true},{"@type":"LocationFeatureSpecification","name":"Pet care","value":true}],
-"makesOffer":{"@type":"Offer","priceCurrency":"BRL","lowPrice":"677540","highPrice":"764886","availability":"https://schema.org/LimitedAvailability","seller":{"@id":"https://www.frentemarpg.com.br/#agente"}}}
+"makesOffer":{"@type":"AggregateOffer","priceCurrency":"BRL","lowPrice":"727464","highPrice":"826904","offerCount":7,"availability":"https://schema.org/LimitedAvailability","seller":{"@id":"https://www.frentemarpg.com.br/#agente"}}}
 ]}
 </script>
 
